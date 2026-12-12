@@ -1,0 +1,12 @@
+{
+  "name": "sumvip-predict-api",
+  "version": "1.0.0",
+  "description": "API du doan SumVip - chi route /api/sumvip/predict",
+  "main": "sumvip.js",
+  "scripts": {
+    "start": "node sumvip.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
